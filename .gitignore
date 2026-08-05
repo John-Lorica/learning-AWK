@@ -53,3 +53,19 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Temporary & Log Files
+*.log
+*.tmp
+*.swp
+*~
+
+# OS / Editor Specific
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Execution Output Dumps
+/data/output/
+/tmp/
